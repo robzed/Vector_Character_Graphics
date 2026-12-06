@@ -272,21 +272,54 @@ def draw_lines(turtle, lines, offset_x = 0, offset_y = 0):
         index += 1
         y = 2 * ( - (lines[index] + offset_y))
         index += 1
-        if state == 128:
+        if state == DRAW:
             turtle.setposition(x,y)
-        elif state == 0:
+        elif state == MOVE:
             turtle.teleport(x,y)
         else:
             print("Don't know state?!?! State=", state)
 
-def show_info(lines):
+def show_info(name, lines):
     # offset x (minimum)
     # offset y (minimum)
     # height
     # width
     # list of points without offsets, and 128=DRAW, 0=NO_DRAW replaced
     # width, height metadata
-    pass 
+    output = [f"{name} = ["]
+    index = 0
+    number = 0
+    min_x = 1000000
+    min_y = 1000000
+    max_x = 0
+    max_y = 0
+    while index < len(lines):
+        state = lines[index]
+        x = lines[index+1]
+        y = lines[index+2]
+        min_x = min(x, min_x)
+        min_y = min(y, min_y)
+        max_x = max(x, max_x)
+        max_y = max(y, max_y)
+
+        index += 3
+        if state == 128:
+            state = "DRAW"
+        elif state == 0:
+            state = "MOVE"
+        else:
+            print("Don't know state?!?! State=", state)
+            continue
+
+        if number == 0:
+            output.append("\n    ")
+            number = 4
+        number -= 1
+        output.append(f"{state}, {x}, {y}, ")
+
+    output.append(f"\n    # min=({min_x}, {min_y}), max=({max_x}, {max_y}), size=({max_x-min_x}, {max_y-min_y})")
+    output.append("\n]\n")
+    print("".join(output))
 
 def draw_list(turtle, list_of_lines):
     for item in list_of_lines:
@@ -294,13 +327,18 @@ def draw_list(turtle, list_of_lines):
         print(name)
         if offset_table is None:
             draw_lines(turtle, lines)
-            show_info(lines)
+            show_info(name, lines)
         else:
             number_entries = len(offset_table)//2
             for i in range(number_entries):
                 draw_lines(turtle, lines, offset_x=offset_table[i*2], offset_y=offset_table[2*i+1])
 
 
+
+#
+# For testing the drawing data above, we use turtle. We could 
+# also use tkinter canvas or an add in library.
+#
 
 import turtle
 
