@@ -27,6 +27,9 @@ DISPLI = [
     120, 120, 
 ]
 
+MOVE = 0
+DRAW = 128
+
 GRID = [
     # Basic Grid
     0, 0, 0, 128, 40, 40, 
@@ -50,19 +53,17 @@ GRID = [
     17, 128, 32, 17, 128, 32, 3, 0, 8, 25, 128, 6, 23, 128, 4, 23, 
     128, 2, 25, 128, 2, 35, 128, 4, 37, 128, 6, 37, 128, 8, 35, 0, 
     12, 23, 128, 16, 23, 128, 18, 25, 128, 18, 35, 128, 16, 37, 128, 12, 
-    37, 128, 12, 23, 255, 
+    37, 128, 12, 23, 
 ]
 
 LARGE0 = [
     0, 15, 5, 128, 25, 5, 128, 30, 10, 128, 30, 
-    30, 128, 25, 35, 128, 15, 35, 128, 10, 30, 128, 10, 10, 128, 15, 5, 
-    255, 
+    30, 128, 25, 35, 128, 15, 35, 128, 10, 30, 128, 10, 10, 128, 15, 5,  
 ]
 
 
 LARGE1 = [
-    0, 15, 10, 128, 20, 5, 128, 20, 35, 0, 15, 35, 128, 25, 35, 
-    255, 
+    0, 15, 10, 128, 20, 5, 128, 20, 35, 0, 15, 35, 128, 25, 35,  
 ]
 
     # Stuff down the bottom of the display
@@ -136,30 +137,29 @@ Letter_R2 = [
     128, 212, 220, 128, 215, 220, 128, 218, 223, 
     128, 218, 240, 0, 225, 240, 
     128, 230, 240, 128, 225, 235, 128, 230, 235, 
-    128, 225, 240, 
-    255, 
+    128, 225, 240,  
 ]
 
 all_lines = [
-    ( GRID, None ),
-    ( LARGE0, DISPLI ),
-    ( LARGE1, DISPLI ),
-    ( Letter_K, None ),
-    ( Dash, None ),
-    ( Letter_M, None ),
-    ( Letter_A, None ),
-    ( Letter_P, None ),
-    ( Letter_P2, None ),
-    ( Letter_E, None ),
-    ( Letter_R, None ),
-    ( small_b, None ),
-    ( small_y, None ),
-    ( Letter_R2, None ),
+    ( GRID, None, "GRID"),
+    ( LARGE0, DISPLI, "LARGE0" ),
+    ( LARGE1, DISPLI, "LARGE1" ),
+    ( Letter_K, None, "Letter_K" ),
+    ( Dash, None, "Dash" ),
+    ( Letter_M, None, "Letter_M" ),
+    ( Letter_A, None, "Letter_A" ),
+    ( Letter_P, None, "Letter_P" ),
+    ( Letter_P2, None, "Letter_P2" ),
+    ( Letter_E, None, "Letter_E" ),
+    ( Letter_R, None, "Letter_R" ),
+    ( small_b, None, "small_b" ),
+    ( small_y, None, "small_y" ),
+    ( Letter_R2, None, "Letter_R2" ),
 ]
 
 def draw_lines(turtle, lines, offset_x = 0, offset_y = 0):
     index = 0
-    while index < len(lines) and lines[index] != 255:
+    while index < len(lines):
         state = lines[index]
         index += 1
         x = 2 * (  (lines[index] + offset_x))
@@ -184,7 +184,7 @@ def show_info(lines):
 
 def draw_list(turtle, list_of_lines):
     for item in list_of_lines:
-        lines, offset_table = item
+        lines, offset_table, name = item
         if offset_table is None:
             draw_lines(turtle, lines)
             show_info(lines)
