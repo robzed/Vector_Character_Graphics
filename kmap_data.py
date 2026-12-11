@@ -286,7 +286,7 @@ def show_info(name, lines):
     # width
     # list of points without offsets, and 128=DRAW, 0=NO_DRAW replaced
     # width, height metadata
-    output = [f"{name} = ["]
+    output = []
     index = 0
     number = 0
     min_x = 1000000
@@ -317,14 +317,18 @@ def show_info(name, lines):
         number -= 1
         output.append(f"{state}, {x}, {y}, ")
 
-    output.append(f"\n    # min=({min_x}, {min_y}), max=({max_x}, {max_y}), size=({max_x-min_x}, {max_y-min_y})")
-    output.append("\n]\n")
+
+
+    print(f"{name} = ", end="")
+    print(f"    {{ offset:({min_x}, {min_y}), data:[ # max=({max_x}, {max_y}), size=({max_x-min_x}, {max_y-min_y})")
+    print("[", end="")
     print("".join(output))
+    print("] }} \n")
 
 def draw_list(turtle, list_of_lines):
     for item in list_of_lines:
         lines, offset_table, name = item
-        print(name)
+
         if offset_table is None:
             draw_lines(turtle, lines)
             show_info(name, lines)
