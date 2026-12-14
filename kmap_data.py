@@ -118,9 +118,9 @@ LARGE1 = {
     # Stuff down the bottom of the display
 
 Dash = {
-'size' : (6, 0),
+'size' : (6, 20),
 'data' : [
-    MOVE, 0, 0, DRAW, 6, 0, 
+    MOVE, 0, 10, DRAW, 6, 10, 
 ] } 
 
 Letter_cross_dot = {
@@ -130,11 +130,18 @@ Letter_cross_dot = {
     DRAW, 0, 5, 
 ] } 
 
-Letter_dot = {
+Letter_dot_no_offset = {
 'size' : (2, 2),
 'data' : [
     MOVE, 0, 2, DRAW, 2, 2, DRAW, 2, 0, DRAW, 0, 0, 
     DRAW, 0, 2, 
+] } 
+
+Letter_dot20 = {
+'size' : (2, 20),
+'data' : [
+    MOVE, 0, 20, DRAW, 2, 20, DRAW, 2, 18, DRAW, 0, 18, 
+    DRAW, 0, 20, 
 ] } 
 
 Letter_A = {
@@ -376,7 +383,7 @@ alphabet = [
     ( Letter_Y, None, "Y", None ),
     ( Letter_Z, None, "Z", None ),
     ( Dash, None, "Dash", None ),
-    ( Letter_dot, None, "Letter_dot", None ),
+    ( Letter_dot20, None, "Letter_dot20", None ),
 ]
 
 
@@ -390,7 +397,7 @@ origin_kmap = [
     ( LARGE0, DISPLI, "LARGE0", (10, 5) ),
     ( LARGE1, DISPLI, "LARGE1", (15, 5) ),
     ( Letter_wide_K, None, "Letter_wide_K", (10, 220) ),
-    ( Dash, None, "Dash", (22, 230) ),
+    ( Dash, None, "Dash", (22, 220) ),
     ( Letter_M, None, "Letter_M", (32, 220) ),
     ( Letter_A, None, "Letter_A", (42, 220) ),
     ( Letter_P, None, "Letter_P", (52, 220) ),
@@ -402,7 +409,7 @@ origin_kmap = [
     ( Letter_R, None, "Letter_R2", (122, 220) ),
     ( Letter_O, None, "Letter_O", (132, 220) ),
     ( Letter_B, None, "Letter_B", (142, 220) ),
-    ( Letter_dot, None, "Letter_dot", (154, 238) ),
+    ( Letter_dot_no_offset, None, "Letter_dot_no_offset", (154, 238) ),
     ( Letter_P, None, "Letter_P3", (162, 220) ),
     ( Letter_R, None, "Letter_R3", (172, 220) ),
     ( Letter_O, None, "Letter_O2", (182, 220) ),
