@@ -151,13 +151,6 @@ Letter_P = {
     DRAW, 6, 7, DRAW, 3, 10, DRAW, 0, 10, 
 ] } 
 
-Letter_P2 = {
-'size' : (6, 20),
-'data' : [
-    MOVE, 0, 20, DRAW, 0, 0, DRAW, 3, 0, DRAW, 6, 3, 
-    DRAW, 6, 7, DRAW, 3, 10, DRAW, 0, 10, 
-] } 
-
 Letter_E = {
 'size' : (6, 20),
 'data' : [
@@ -186,12 +179,6 @@ small_y = {
     DRAW, 0, 10, MOVE, 4, 5, DRAW, 4, 0, 
 ] } 
 
-Letter_R2 = {
-'size' : (6, 20),
-'data' : [
-    MOVE, 0, 20, DRAW, 0, 0, DRAW, 3, 0, DRAW, 6, 3, 
-    DRAW, 6, 7, DRAW, 3, 10, DRAW, 6, 13, DRAW, 6, 20, 
-] } 
 
 Letter_O = {
 'size' : (6, 20),
@@ -213,35 +200,6 @@ Letter_dot = {
 'data' : [
     MOVE, 0, 2, DRAW, 2, 2, DRAW, 2, 0, DRAW, 0, 0, 
     DRAW, 0, 2, 
-] } 
-
-Letter_P3 = {
-'size' : (6, 20),
-'data' : [
-    MOVE, 0, 20, DRAW, 0, 0, DRAW, 3, 0, DRAW, 6, 3, 
-    DRAW, 6, 7, DRAW, 3, 10, DRAW, 0, 10, 
-] } 
-
-Letter_R3 = {
-'size' : (6, 20),
-'data' : [
-    MOVE, 0, 20, DRAW, 0, 0, DRAW, 3, 0, DRAW, 6, 3, 
-    DRAW, 6, 7, DRAW, 3, 10, DRAW, 6, 13, DRAW, 6, 20, 
-] } 
-
-Letter_O2 = {
-'size' : (6, 20),
-'data' : [
-    MOVE, 3, 20, DRAW, 0, 17, DRAW, 0, 3, DRAW, 3, 0, 
-    DRAW, 6, 3, DRAW, 6, 17, DRAW, 3, 20, 
-] } 
-
-Letter_B2 = {
-'size' : (6, 20),
-'data' : [
-    MOVE, 0, 20, DRAW, 0, 0, DRAW, 3, 0, DRAW, 6, 3, 
-    DRAW, 6, 7, DRAW, 3, 10, DRAW, 6, 13, DRAW, 6, 17, 
-    DRAW, 3, 20, DRAW, 0, 20, 
 ] } 
 
 Letter_I = {
@@ -282,19 +240,19 @@ all_lines = [
     ( Letter_M, None, "Letter_M", (32, 220) ),
     ( Letter_A, None, "Letter_A", (42, 220) ),
     ( Letter_P, None, "Letter_P", (52, 220) ),
-    ( Letter_P2, None, "Letter_P2", (62, 220) ),
+    ( Letter_P, None, "Letter_P2", (62, 220) ),
     ( Letter_E, None, "Letter_E", (72, 220) ),
     ( Letter_R, None, "Letter_R", (82, 220) ),
     ( small_b, None, "small_b", (100, 225) ),
     ( small_y, None, "small_y", (106, 230) ),
-    ( Letter_R2, None, "Letter_R2", (122, 220) ),
+    ( Letter_R, None, "Letter_R2", (122, 220) ),
     ( Letter_O, None, "Letter_O", (132, 220) ),
     ( Letter_B, None, "Letter_B", (142, 220) ),
     ( Letter_dot, None, "Letter_dot", (154, 238) ),
-    ( Letter_P3, None, "Letter_P3", (162, 220) ),
-    ( Letter_R3, None, "Letter_R3", (172, 220) ),
-    ( Letter_O2, None, "Letter_O2", (182, 220) ),
-    ( Letter_B2, None, "Letter_B2", (192, 220) ),
+    ( Letter_P, None, "Letter_P3", (162, 220) ),
+    ( Letter_R, None, "Letter_R3", (172, 220) ),
+    ( Letter_O, None, "Letter_O2", (182, 220) ),
+    ( Letter_B, None, "Letter_B2", (192, 220) ),
     ( Letter_I, None, "Letter_I", (203, 220) ),
     ( Letter_N, None, "Letter_N", (212, 220) ),
     ( Letter_cross_dot, None, "Letter_cross_dot", (225, 235) ),
