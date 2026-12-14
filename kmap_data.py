@@ -117,24 +117,24 @@ LARGE1 = {
 
     # Stuff down the bottom of the display
 
-Letter_K = {
-'size' : (10, 20),
-'data' : [
-    MOVE, 0, 0, DRAW, 0, 20, MOVE, 10, 20, DRAW, 0, 10, 
-    DRAW, 10, 0, 
-] } 
-
 Dash = {
 'size' : (6, 0),
 'data' : [
     MOVE, 0, 0, DRAW, 6, 0, 
 ] } 
 
-Letter_M = {
-'size' : (6, 20),
+Letter_cross_dot = {
+'size' : (5, 5),
 'data' : [
-    MOVE, 0, 20, DRAW, 0, 0, DRAW, 3, 3, DRAW, 6, 0, 
-    DRAW, 6, 20, 
+    MOVE, 0, 5, DRAW, 5, 5, DRAW, 0, 0, DRAW, 5, 0, 
+    DRAW, 0, 5, 
+] } 
+
+Letter_dot = {
+'size' : (2, 2),
+'data' : [
+    MOVE, 0, 2, DRAW, 2, 2, DRAW, 2, 0, DRAW, 0, 0, 
+    DRAW, 0, 2, 
 ] } 
 
 Letter_A = {
@@ -144,11 +144,12 @@ Letter_A = {
     DRAW, 6, 10, DRAW, 0, 10, MOVE, 6, 10, DRAW, 6, 20, 
 ] } 
 
-Letter_P = {
+Letter_B = {
 'size' : (6, 20),
 'data' : [
     MOVE, 0, 20, DRAW, 0, 0, DRAW, 3, 0, DRAW, 6, 3, 
-    DRAW, 6, 7, DRAW, 3, 10, DRAW, 0, 10, 
+    DRAW, 6, 7, DRAW, 3, 10, DRAW, 6, 13, DRAW, 6, 17, 
+    DRAW, 3, 20, DRAW, 0, 20, 
 ] } 
 
 Letter_E = {
@@ -158,12 +159,56 @@ Letter_E = {
     MOVE, 0, 10, DRAW, 4, 10, 
 ] } 
 
+Letter_I = {
+'size' : (4, 20),
+'data' : [
+    MOVE, 0, 20, DRAW, 4, 20, MOVE, 2, 20, DRAW, 2, 0, 
+    MOVE, 0, 0, DRAW, 4, 0, 
+] } 
+
+Letter_K = {
+'size' : (10, 20),
+'data' : [
+    MOVE, 0, 0, DRAW, 0, 20, MOVE, 10, 20, DRAW, 0, 10, 
+    DRAW, 10, 0, 
+] } 
+
+Letter_M = {
+'size' : (6, 20),
+'data' : [
+    MOVE, 0, 20, DRAW, 0, 0, DRAW, 3, 3, DRAW, 6, 0, 
+    DRAW, 6, 20, 
+] } 
+
+Letter_N = {
+'size' : (6, 20),
+'data' : [
+    MOVE, 0, 20, DRAW, 0, 0, DRAW, 3, 0, DRAW, 6, 3, 
+    DRAW, 6, 20, 
+] } 
+
+Letter_O = {
+'size' : (6, 20),
+'data' : [
+    MOVE, 3, 20, DRAW, 0, 17, DRAW, 0, 3, DRAW, 3, 0, 
+    DRAW, 6, 3, DRAW, 6, 17, DRAW, 3, 20, 
+] } 
+
+Letter_P = {
+'size' : (6, 20),
+'data' : [
+    MOVE, 0, 20, DRAW, 0, 0, DRAW, 3, 0, DRAW, 6, 3, 
+    DRAW, 6, 7, DRAW, 3, 10, DRAW, 0, 10, 
+] } 
+
 Letter_R = {
 'size' : (6, 20),
 'data' : [
     MOVE, 0, 20, DRAW, 0, 0, DRAW, 3, 0, DRAW, 6, 3, 
     DRAW, 6, 7, DRAW, 3, 10, DRAW, 6, 13, DRAW, 6, 20, 
 ] } 
+
+
 
 small_b = {
 'size' : (4, 10),
@@ -180,53 +225,12 @@ small_y = {
 ] } 
 
 
-Letter_O = {
-'size' : (6, 20),
-'data' : [
-    MOVE, 3, 20, DRAW, 0, 17, DRAW, 0, 3, DRAW, 3, 0, 
-    DRAW, 6, 3, DRAW, 6, 17, DRAW, 3, 20, 
-] } 
-
-Letter_B = {
-'size' : (6, 20),
-'data' : [
-    MOVE, 0, 20, DRAW, 0, 0, DRAW, 3, 0, DRAW, 6, 3, 
-    DRAW, 6, 7, DRAW, 3, 10, DRAW, 6, 13, DRAW, 6, 17, 
-    DRAW, 3, 20, DRAW, 0, 20, 
-] } 
-
-Letter_dot = {
-'size' : (2, 2),
-'data' : [
-    MOVE, 0, 2, DRAW, 2, 2, DRAW, 2, 0, DRAW, 0, 0, 
-    DRAW, 0, 2, 
-] } 
-
-Letter_I = {
-'size' : (4, 20),
-'data' : [
-    MOVE, 0, 20, DRAW, 4, 20, MOVE, 2, 20, DRAW, 2, 0, 
-    MOVE, 0, 0, DRAW, 4, 0, 
-] } 
-
-Letter_N = {
-'size' : (6, 20),
-'data' : [
-    MOVE, 0, 20, DRAW, 0, 0, DRAW, 3, 0, DRAW, 6, 3, 
-    DRAW, 6, 20, 
-] } 
-
-Letter_cross_dot = {
-'size' : (5, 5),
-'data' : [
-    MOVE, 0, 5, DRAW, 5, 5, DRAW, 0, 0, DRAW, 5, 0, 
-    DRAW, 0, 5, 
-] } 
 
 
 
 
-all_lines = [
+
+origin_kmap = [
     ( GRID, None, "GRID", (0, 0)),
     ( GRID_coordinates, None, "GRID_coordinates", (21, 23)),
     ( Letter_little_A, None, "Letter_little_A", (22, 3)),
@@ -378,7 +382,7 @@ def main():
     wn.title("Turtle")
     myTurtle = turtle.Turtle()
 
-    draw_list(myTurtle, all_lines)
+    draw_list(myTurtle, origin_kmap)
 
     # myTurtle.forward(100)
     turtle.done()
