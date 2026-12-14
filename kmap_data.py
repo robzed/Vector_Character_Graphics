@@ -4,137 +4,16 @@
 #
 # Released under the MIT License
 
-DISPLI = [
-    # These are the display coordinates for the large 1 and large 0
-    40, 40, 
-    160, 40, 
-    80, 40, 
-    120, 40, 
-    
-    40, 160, 
-    160, 160, 
-    80, 160, 
-    120, 160, 
-    
-    40, 80, 
-    160, 80, 
-    80, 80, 
-    120, 80, 
-    
-    40, 120, 
-    160, 120, 
-    80, 120, 
-    120, 120, 
-]
-
 MOVE = 0
 DRAW = 128
 
-GRID = {
-'size' : (200, 200),
-'data' : [
-    # Basic Grid
-    # Outside
-    MOVE, 0, 0, DRAW, 40, 40, 
-    DRAW, 200, 40, DRAW, 200, 200, DRAW, 40, 200, DRAW, 40, 40, 
-
-    # lines across and down
-    MOVE, 80, 40, DRAW, 80, 200, 
-    MOVE, 120, 200, DRAW, 120, 40, 
-    MOVE, 160, 40,  DRAW, 160, 200, 
-    MOVE, 200, 160, DRAW, 40, 160, 
-    MOVE, 40, 120,  DRAW, 200, 120, 
-    MOVE, 200, 80, DRAW, 40, 80, 
-] }
-
-# Small 0 and 1's 
-GRID_coordinates = {
-'size' : (167, 164),
-'data' : [
-    MOVE, 31, 0, DRAW, 37, 0, DRAW, 37, 14, DRAW, 31, 14, DRAW, 31, 0, 
-    MOVE, 41, 0, DRAW, 47, 0, DRAW, 47, 14, DRAW, 41, 14, DRAW, 41, 0, 
-    MOVE, 71, 0, DRAW, 77, 0, DRAW, 77, 14, DRAW, 71, 14, DRAW, 71, 0, 
-    MOVE, 84, 0, DRAW, 84, 14, 
-    MOVE, 114, 0, DRAW, 114, 14, MOVE, 124, 0, DRAW, 124, 14, 
-    MOVE, 154, 0, DRAW, 154, 14, 
-    MOVE, 161, 0, DRAW, 167, 0, DRAW, 167, 14, DRAW, 161, 14, DRAW, 161, 0, 
-    MOVE, 0, 30, DRAW, 6, 30, DRAW, 6, 44, DRAW, 0, 44, DRAW, 0, 30, 
-    MOVE, 10, 30, DRAW, 16, 30, DRAW, 16, 44, DRAW, 10, 44, DRAW, 10, 30, 
-    MOVE, 0, 70, DRAW, 6, 70, DRAW, 6, 84, DRAW, 0, 84, DRAW, 0, 70, 
-    MOVE, 13, 70, DRAW, 13, 84, 
-    MOVE, 3, 110, DRAW, 3, 124, 
-    MOVE, 13, 110, DRAW, 13, 124, 
-    MOVE, 3, 150, DRAW, 3, 164, 
-    MOVE, 10, 150, DRAW, 16, 150, DRAW, 16, 164, DRAW, 10, 164, DRAW, 10, 150, 
-] } 
-
-Letter_little_A = {
-'size' : (6, 14),
-'data' : [
-    MOVE, 0, 14, DRAW, 0, 2, DRAW, 2, 0, DRAW, 4, 0, 
-    DRAW, 6, 2, DRAW, 6, 7, DRAW, 0, 7, MOVE, 6, 7, 
-    DRAW, 6, 14, 
-] } 
-
-Letter_little_B = {
-'size' : (6, 14),
-'data' : [
-    MOVE, 0, 0, DRAW, 4, 0, DRAW, 6, 2, DRAW, 6, 5, 
-    DRAW, 4, 7, DRAW, 0, 7, MOVE, 4, 7, DRAW, 6, 9, 
-    DRAW, 6, 12, DRAW, 4, 14, DRAW, 0, 14, DRAW, 0, 0, 
-] } 
-
-Letter_little_C = {
-'size' : (6, 14),
-'data' : [
-    MOVE, 6, 2, DRAW, 4, 0, DRAW, 2, 0, DRAW, 0, 2, 
-    DRAW, 0, 12, DRAW, 2, 14, DRAW, 4, 14, DRAW, 6, 12, 
-] } 
-
-Letter_little_D = {
-'size' : (6, 14),
-'data' : [
-    MOVE, 0, 0, DRAW, 4, 0, DRAW, 6, 2, DRAW, 6, 12, 
-    DRAW, 4, 14, DRAW, 0, 14, DRAW, 0, 0, 
-] } 
-
-
-LARGE0 = {
-'size' : (20, 30),
-'data' : [
-    MOVE, 5, 0, DRAW, 15, 0, DRAW, 20, 5, DRAW, 20, 25, 
-    DRAW, 15, 30, DRAW, 5, 30, DRAW, 0, 25, DRAW, 0, 5, 
-    DRAW, 5, 0, 
-] } 
-
-
-LARGE1 = {
-'size' : (10, 30),
-'data' : [
-    MOVE, 0, 5, DRAW, 5, 0, DRAW, 5, 30, MOVE, 0, 30, 
-    DRAW, 10, 30, 
-] } 
-
-    # Stuff down the bottom of the display
+inter_character_gap = 4
+inter_line_gap = 5
 
 Dash = {
 'size' : (6, 20),
 'data' : [
     MOVE, 0, 10, DRAW, 6, 10, 
-] } 
-
-Letter_cross_dot = {
-'size' : (5, 5),
-'data' : [
-    MOVE, 0, 5, DRAW, 5, 5, DRAW, 0, 0, DRAW, 5, 0, 
-    DRAW, 0, 5, 
-] } 
-
-Letter_dot_no_offset = {
-'size' : (2, 2),
-'data' : [
-    MOVE, 0, 2, DRAW, 2, 2, DRAW, 2, 0, DRAW, 0, 0, 
-    DRAW, 0, 2, 
 ] } 
 
 Letter_dot20 = {
@@ -331,29 +210,79 @@ Letter_Z = {
 ] } 
 
 
-small_b = {
-'size' : (4, 10),
+Number_0 = {
+'size' : (6, 20),
 'data' : [
-    MOVE, 0, 0, DRAW, 0, 10, DRAW, 4, 10, DRAW, 4, 5, 
-    DRAW, 0, 5, 
+    MOVE, 0, 0, DRAW, 6, 0, DRAW, 6, 20, 
+    DRAW, 0, 20, DRAW, 0, 0, 
 ] } 
 
-small_y = {
-'size' : (4, 10),
+Number_1 = {
+'size' : (4, 20),
 'data' : [
-    MOVE, 0, 0, DRAW, 0, 5, DRAW, 4, 5, DRAW, 4, 10, 
-    DRAW, 0, 10, MOVE, 4, 5, DRAW, 4, 0, 
-] } 
-
-
-Letter_wide_K = {
-'size' : (10, 20),
-'data' : [
-    MOVE, 0, 0, DRAW, 0, 20, MOVE, 10, 20, DRAW, 0, 10, 
-    DRAW, 10, 0, 
+    MOVE, 2, 20, DRAW, 2, 0, 
 ] } 
 
 
+Number_2 = {
+'size' : (6, 20),
+'data' : [
+    MOVE, 0, 0, DRAW, 6, 0, DRAW, 6, 10, DRAW, 0, 10, 
+    DRAW, 0, 20, DRAW, 6, 20, 
+] } 
+
+Number_3 = {
+'size' : (6, 20),
+'data' : [
+    MOVE, 0, 20, DRAW, 6, 20, DRAW, 6, 0, DRAW, 0, 0, 
+    MOVE, 2, 10, DRAW, 6, 10, 
+] } 
+
+Number_4 = {
+'size' : (6, 20),
+'data' : [
+    MOVE, 0, 0, DRAW, 0, 12, DRAW, 6, 12, 
+    MOVE, 3, 20, DRAW, 3, 8, 
+] } 
+
+Number_5 = {
+'size' : (6, 20),
+'data' : [
+    MOVE, 6, 0, DRAW, 0, 0, DRAW, 0, 10, DRAW, 6, 10,  
+    DRAW, 6, 20, DRAW, 0, 20, 
+] } 
+
+Number_6 = {
+'size' : (6, 20),
+'data' : [
+    MOVE, 6, 0, DRAW, 0, 0, DRAW, 0, 10, DRAW, 6, 10, 
+    DRAW, 6, 20, DRAW, 0, 20, DRAW, 0, 10,
+] } 
+
+Number_7 = {
+'size' : (6, 20),
+'data' : [
+    MOVE, 0, 0, DRAW, 6, 0, DRAW, 6, 20
+] } 
+
+Number_8 = {
+'size' : (6, 20),
+'data' : [
+    MOVE, 0, 0, DRAW, 6, 0, DRAW, 6, 20, DRAW, 0, 20, DRAW, 0, 0,
+    MOVE, 0, 10, DRAW,  6, 10,
+] } 
+
+Number_9 = {
+'size' : (6, 20),
+'data' : [
+    MOVE, 0, 20, DRAW, 6, 20, DRAW, 6, 0, DRAW, 0, 0, 
+    DRAW, 0, 10, DRAW, 6, 10, 
+] } 
+
+Letter_space = {
+'size' : (6, 20),
+'data' : [
+] } 
 
 alphabet = [
     ( Letter_A, None, "A", (0, 0) ),
@@ -382,8 +311,177 @@ alphabet = [
     ( Letter_X, None, "X", None ),
     ( Letter_Y, None, "Y", None ),
     ( Letter_Z, None, "Z", None ),
-    ( Dash, None, "Dash", None ),
-    ( Letter_dot20, None, "Letter_dot20", None ),
+    ( Number_0, None, "0", None ),
+    ( Number_1, None, "1", None ),
+    ( Number_2, None, "2", None ),
+    ( Number_3, None, "3", None ),
+    ( Number_4, None, "4", None ),
+    ( Number_5, None, "5", None ),
+    ( Number_6, None, "6", None ),
+    ( Number_7, None, "7", None ),
+    ( Number_8, None, "8", None ),
+    ( Number_9, None, "9", None ),
+
+    ( Dash, None, "-", None ),
+    ( Letter_dot20, None, ".", None ),
+    ( Letter_space, None, " ", None ),
+]
+
+letter_lookup = {}
+for element in alphabet:
+    lines, offset_table, name, offset = element
+    letter_lookup[name] = lines
+
+
+#
+# Specials used by kmap display
+#
+
+
+GRID = {
+'size' : (200, 200),
+'data' : [
+    # Basic Grid
+    # Outside
+    MOVE, 0, 0, DRAW, 40, 40, 
+    DRAW, 200, 40, DRAW, 200, 200, DRAW, 40, 200, DRAW, 40, 40, 
+
+    # lines across and down
+    MOVE, 80, 40, DRAW, 80, 200, 
+    MOVE, 120, 200, DRAW, 120, 40, 
+    MOVE, 160, 40,  DRAW, 160, 200, 
+    MOVE, 200, 160, DRAW, 40, 160, 
+    MOVE, 40, 120,  DRAW, 200, 120, 
+    MOVE, 200, 80, DRAW, 40, 80, 
+] }
+
+# Small 0 and 1's 
+GRID_coordinates = {
+'size' : (167, 164),
+'data' : [
+    MOVE, 31, 0, DRAW, 37, 0, DRAW, 37, 14, DRAW, 31, 14, DRAW, 31, 0, 
+    MOVE, 41, 0, DRAW, 47, 0, DRAW, 47, 14, DRAW, 41, 14, DRAW, 41, 0, 
+    MOVE, 71, 0, DRAW, 77, 0, DRAW, 77, 14, DRAW, 71, 14, DRAW, 71, 0, 
+    MOVE, 84, 0, DRAW, 84, 14, 
+    MOVE, 114, 0, DRAW, 114, 14, MOVE, 124, 0, DRAW, 124, 14, 
+    MOVE, 154, 0, DRAW, 154, 14, 
+    MOVE, 161, 0, DRAW, 167, 0, DRAW, 167, 14, DRAW, 161, 14, DRAW, 161, 0, 
+    MOVE, 0, 30, DRAW, 6, 30, DRAW, 6, 44, DRAW, 0, 44, DRAW, 0, 30, 
+    MOVE, 10, 30, DRAW, 16, 30, DRAW, 16, 44, DRAW, 10, 44, DRAW, 10, 30, 
+    MOVE, 0, 70, DRAW, 6, 70, DRAW, 6, 84, DRAW, 0, 84, DRAW, 0, 70, 
+    MOVE, 13, 70, DRAW, 13, 84, 
+    MOVE, 3, 110, DRAW, 3, 124, 
+    MOVE, 13, 110, DRAW, 13, 124, 
+    MOVE, 3, 150, DRAW, 3, 164, 
+    MOVE, 10, 150, DRAW, 16, 150, DRAW, 16, 164, DRAW, 10, 164, DRAW, 10, 150, 
+] } 
+
+Letter_little_A = {
+'size' : (6, 14),
+'data' : [
+    MOVE, 0, 14, DRAW, 0, 2, DRAW, 2, 0, DRAW, 4, 0, 
+    DRAW, 6, 2, DRAW, 6, 7, DRAW, 0, 7, MOVE, 6, 7, 
+    DRAW, 6, 14, 
+] } 
+
+Letter_little_B = {
+'size' : (6, 14),
+'data' : [
+    MOVE, 0, 0, DRAW, 4, 0, DRAW, 6, 2, DRAW, 6, 5, 
+    DRAW, 4, 7, DRAW, 0, 7, MOVE, 4, 7, DRAW, 6, 9, 
+    DRAW, 6, 12, DRAW, 4, 14, DRAW, 0, 14, DRAW, 0, 0, 
+] } 
+
+Letter_little_C = {
+'size' : (6, 14),
+'data' : [
+    MOVE, 6, 2, DRAW, 4, 0, DRAW, 2, 0, DRAW, 0, 2, 
+    DRAW, 0, 12, DRAW, 2, 14, DRAW, 4, 14, DRAW, 6, 12, 
+] } 
+
+Letter_little_D = {
+'size' : (6, 14),
+'data' : [
+    MOVE, 0, 0, DRAW, 4, 0, DRAW, 6, 2, DRAW, 6, 12, 
+    DRAW, 4, 14, DRAW, 0, 14, DRAW, 0, 0, 
+] } 
+
+
+LARGE0 = {
+'size' : (20, 30),
+'data' : [
+    MOVE, 5, 0, DRAW, 15, 0, DRAW, 20, 5, DRAW, 20, 25, 
+    DRAW, 15, 30, DRAW, 5, 30, DRAW, 0, 25, DRAW, 0, 5, 
+    DRAW, 5, 0, 
+] } 
+
+
+LARGE1 = {
+'size' : (10, 30),
+'data' : [
+    MOVE, 0, 5, DRAW, 5, 0, DRAW, 5, 30, MOVE, 0, 30, 
+    DRAW, 10, 30, 
+] } 
+
+small_b = {
+'size' : (4, 10),
+'data' : [
+    MOVE, 0, 0, DRAW, 0, 10, DRAW, 4, 10, DRAW, 4, 5, 
+    DRAW, 0, 5, 
+] } 
+
+small_y = {
+'size' : (4, 10),
+'data' : [
+    MOVE, 0, 0, DRAW, 0, 5, DRAW, 4, 5, DRAW, 4, 10, 
+    DRAW, 0, 10, MOVE, 4, 5, DRAW, 4, 0, 
+] } 
+
+
+Letter_wide_K = {
+'size' : (10, 20),
+'data' : [
+    MOVE, 0, 0, DRAW, 0, 20, MOVE, 10, 20, DRAW, 0, 10, 
+    DRAW, 10, 0, 
+] } 
+
+Letter_cross_dot = {
+'size' : (5, 5),
+'data' : [
+    MOVE, 0, 5, DRAW, 5, 5, DRAW, 0, 0, DRAW, 5, 0, 
+    DRAW, 0, 5, 
+] } 
+
+Letter_dot_no_offset = {
+'size' : (2, 2),
+'data' : [
+    MOVE, 0, 2, DRAW, 2, 2, DRAW, 2, 0, DRAW, 0, 0, 
+    DRAW, 0, 2, 
+] } 
+
+
+
+DISPLI = [
+    # These are the display coordinates for the large 1 and large 0
+    40, 40, 
+    160, 40, 
+    80, 40, 
+    120, 40, 
+    
+    40, 160, 
+    160, 160, 
+    80, 160, 
+    120, 160, 
+    
+    40, 80, 
+    160, 80, 
+    80, 80, 
+    120, 80, 
+    
+    40, 120, 
+    160, 120, 
+    80, 120, 
+    120, 120, 
 ]
 
 
@@ -423,8 +521,6 @@ origin_kmap = [
 def draw_lines(turtle, shape, offset_x = 0, offset_y = 0):
 
     size = shape['size']
-    size_x = size[0]
-    size_y = size[1] 
     lines = shape['data']
 
     index = 0
@@ -441,6 +537,8 @@ def draw_lines(turtle, shape, offset_x = 0, offset_y = 0):
             turtle.teleport(x,y)
         else:
             print("Don't know state?!?! State=", state)
+
+    return size
 
 def show_info(name, shape):
     # offset x (minimum)
@@ -537,6 +635,20 @@ def draw_list(turtle, list_of_lines):
                 draw_lines(turtle, lines, offset_x = base_offset_x + offset_table[i*2], offset_y = base_offset_y + offset_table[2*i+1])
                 show_info(name, lines)
 
+def draw_string(turtle, current_offset_x, current_offset_y, string):
+    for char in string:
+        if char in letter_lookup:
+            lines = letter_lookup[char]
+        else:
+            lines = letter_lookup["X"]
+
+        size = draw_lines(turtle, lines, offset_x = current_offset_x, offset_y = current_offset_y)
+        size_x = size[0]
+        size_y = size[1]
+        current_offset_x += size_x + inter_character_gap
+        if current_offset_x > 200:
+            current_offset_x = 0
+            current_offset_y += size_y + inter_line_gap
 
 
 #
@@ -553,7 +665,9 @@ def main():
     myTurtle = turtle.Turtle()
 
     #draw_list(myTurtle, origin_kmap)
+
     draw_list(myTurtle, alphabet)
+    draw_string(myTurtle, 0, 100, "HELLO - THE QUICK BROWN FOX JUMPS OVER THE LAZY DOG.")
 
     # myTurtle.forward(100)
     turtle.done()
