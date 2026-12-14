@@ -100,18 +100,20 @@ Letter_little_D = {
 
 
 LARGE0 = {
-'size' : (0, 0),
+'size' : (20, 30),
 'data' : [
-    MOVE, 15, 5, DRAW, 25, 5, DRAW, 30, 10, DRAW, 30, 
-    30, DRAW, 25, 35, DRAW, 15, 35, DRAW, 10, 30, DRAW, 10, 10, DRAW, 15, 5,  
-] }
+    MOVE, 5, 0, DRAW, 15, 0, DRAW, 20, 5, DRAW, 20, 25, 
+    DRAW, 15, 30, DRAW, 5, 30, DRAW, 0, 25, DRAW, 0, 5, 
+    DRAW, 5, 0, 
+] } 
 
 
 LARGE1 = {
-'size' : (0, 0),
+'size' : (10, 30),
 'data' : [
-    MOVE, 15, 10, DRAW, 20, 5, DRAW, 20, 35, MOVE, 15, 35, DRAW, 25, 35,  
-] }
+    MOVE, 0, 5, DRAW, 5, 0, DRAW, 5, 30, MOVE, 0, 30, 
+    DRAW, 10, 30, 
+] } 
 
     # Stuff down the bottom of the display
 
@@ -273,8 +275,8 @@ all_lines = [
     ( Letter_little_B, None, "Letter_little_B", (32, 3)),
     ( Letter_little_C, None, "Letter_little_C", (2, 23)),
     ( Letter_little_D, None, "Letter_little_D", (12, 23)),
-    ( LARGE0, DISPLI, "LARGE0", (0, 0) ),
-    ( LARGE1, DISPLI, "LARGE1", (0, 0) ),
+    ( LARGE0, DISPLI, "LARGE0", (10, 5) ),
+    ( LARGE1, DISPLI, "LARGE1", (15, 5) ),
     ( Letter_K, None, "Letter_K", (10, 220) ),
     ( Dash, None, "Dash", (22, 230) ),
     ( Letter_M, None, "Letter_M", (32, 220) ),
@@ -396,11 +398,12 @@ def draw_list(turtle, list_of_lines):
 
         if offset_table is None:
             draw_lines(turtle, lines, offset_x = base_offset_x, offset_y = base_offset_y)
-            show_info(name, lines)
+            #show_info(name, lines)
         else:
             number_entries = len(offset_table)//2
             for i in range(number_entries):
                 draw_lines(turtle, lines, offset_x = base_offset_x + offset_table[i*2], offset_y = base_offset_y + offset_table[2*i+1])
+                show_info(name, lines)
 
 
 
