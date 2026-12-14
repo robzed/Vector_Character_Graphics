@@ -152,11 +152,47 @@ Letter_B = {
     DRAW, 3, 20, DRAW, 0, 20, 
 ] } 
 
+Letter_C = {
+'size' : (6, 20),
+'data' : [
+    MOVE, 6, 4, DRAW, 4, 0, DRAW, 2, 0, DRAW, 0, 4, 
+    DRAW, 0, 16, DRAW, 2, 20, DRAW, 4, 20, DRAW, 6, 16, 
+] } 
+
+Letter_D = {
+'size' : (6, 20),
+'data' : [
+    MOVE, 0, 0, DRAW, 4, 0, DRAW, 6, 4, DRAW, 6, 16, 
+    DRAW, 4, 20, DRAW, 0, 20, DRAW, 0, 0, 
+] } 
+
 Letter_E = {
 'size' : (6, 20),
 'data' : [
     MOVE, 6, 20, DRAW, 0, 20, DRAW, 0, 0, DRAW, 6, 0, 
     MOVE, 0, 10, DRAW, 4, 10, 
+] } 
+
+Letter_F = {
+'size' : (6, 20),
+'data' : [
+    MOVE, 0, 20, DRAW, 0, 0, DRAW, 6, 0, 
+    MOVE, 0, 10, DRAW, 4, 10, 
+] } 
+
+Letter_G = {
+'size' : (6, 20),
+'data' : [
+    MOVE, 6, 4, DRAW, 4, 0, DRAW, 2, 0, DRAW, 0, 4, 
+    DRAW, 0, 16, DRAW, 2, 20, DRAW, 6, 20, DRAW, 6, 12, DRAW, 4, 12,
+] } 
+
+Letter_H = {
+'size' : (6, 20),
+'data' : [
+    MOVE, 0, 20, DRAW, 0, 0,  
+    MOVE, 0, 10, DRAW, 6, 10, 
+    MOVE, 6, 0, DRAW, 6, 20, 
 ] } 
 
 Letter_I = {
@@ -166,11 +202,26 @@ Letter_I = {
     MOVE, 0, 0, DRAW, 4, 0, 
 ] } 
 
-Letter_K = {
-'size' : (10, 20),
+Letter_J = {
+'size' : (6, 20),
 'data' : [
-    MOVE, 0, 0, DRAW, 0, 20, MOVE, 10, 20, DRAW, 0, 10, 
-    DRAW, 10, 0, 
+    MOVE, 2, 0, DRAW, 6, 0, 
+    DRAW, 6, 16, 
+    DRAW, 4, 20, 
+    DRAW, 0, 20 
+] } 
+
+Letter_K = {
+'size' : (6, 20),
+'data' : [
+    MOVE, 0, 0, DRAW, 0, 20, MOVE, 6, 20, DRAW, 0, 10, 
+    DRAW, 6, 0, 
+] } 
+
+Letter_L = {
+'size' : (6, 20),
+'data' : [
+    MOVE, 0, 0, DRAW, 0, 20, DRAW, 6, 20
 ] } 
 
 Letter_M = {
@@ -201,6 +252,14 @@ Letter_P = {
     DRAW, 6, 7, DRAW, 3, 10, DRAW, 0, 10, 
 ] } 
 
+Letter_Q = {
+'size' : (6, 20),
+'data' : [
+    MOVE, 3, 20, DRAW, 0, 17, DRAW, 0, 3, DRAW, 3, 0, 
+    DRAW, 6, 3, DRAW, 6, 17, DRAW, 3, 20, 
+    MOVE, 6, 20, DRAW, 3, 12,
+] } 
+
 Letter_R = {
 'size' : (6, 20),
 'data' : [
@@ -208,6 +267,61 @@ Letter_R = {
     DRAW, 6, 7, DRAW, 3, 10, DRAW, 6, 13, DRAW, 6, 20, 
 ] } 
 
+Letter_S = {
+'size' : (6, 20),
+'data' : [
+    MOVE, 6, 4, DRAW, 4, 0, DRAW, 2, 0, DRAW, 0, 8, 
+    DRAW, 6, 12, DRAW, 4, 20, DRAW, 2, 20, DRAW, 0, 16, 
+] } 
+
+Letter_T = {
+'size' : (6, 20),
+'data' : [
+    MOVE, 3, 20, DRAW, 3, 0, 
+    MOVE, 0, 0, DRAW, 6, 0, 
+] } 
+
+Letter_U = {
+'size' : (6, 20),
+'data' : [
+    MOVE, 0, 0, DRAW, 0, 16, 
+    DRAW, 2, 20, DRAW, 4, 20, 
+    DRAW, 6, 16, DRAW, 6, 0, 
+] } 
+
+Letter_V = {
+'size' : (6, 20),
+'data' : [
+    MOVE, 0, 0, DRAW, 3, 20, DRAW, 6, 0, 
+] } 
+
+Letter_W = {
+'size' : (6, 20),
+'data' : [
+    MOVE, 0, 0, DRAW, 0, 20, DRAW, 3, 12, DRAW, 6, 20, 
+    DRAW, 6, 0, 
+] } 
+
+Letter_X = {
+'size' : (6, 20),
+'data' : [
+    MOVE, 0, 0, DRAW, 6, 20, 
+    MOVE, 0, 20, DRAW, 6, 0, 
+] } 
+
+Letter_Y = {
+'size' : (6, 20),
+'data' : [
+    MOVE, 0, 0, DRAW, 3, 8, DRAW, 6, 0, 
+    MOVE, 3, 8, DRAW, 3, 20, 
+] } 
+
+Letter_Z = {
+'size' : (6, 20),
+'data' : [
+    MOVE, 0, 0, DRAW, 6, 0, 
+    DRAW, 0, 20, DRAW, 6, 20, 
+] } 
 
 
 small_b = {
@@ -225,9 +339,45 @@ small_y = {
 ] } 
 
 
+Letter_wide_K = {
+'size' : (10, 20),
+'data' : [
+    MOVE, 0, 0, DRAW, 0, 20, MOVE, 10, 20, DRAW, 0, 10, 
+    DRAW, 10, 0, 
+] } 
 
 
 
+alphabet = [
+    ( Letter_A, None, "A", (0, 0) ),
+    ( Letter_B, None, "B", None ),
+    ( Letter_C, None, "C", None ),
+    ( Letter_D, None, "D", None ),
+    ( Letter_E, None, "E", None ),
+    ( Letter_F, None, "F", None ),
+    ( Letter_G, None, "G", None ),
+    ( Letter_H, None, "H", None ),
+    ( Letter_I, None, "I", None ),
+    ( Letter_J, None, "J", None ),
+    ( Letter_K, None, "K", None ),
+    ( Letter_L, None, "L", None ),
+    ( Letter_M, None, "M", None ),
+    ( Letter_N, None, "N", None ),
+    ( Letter_O, None, "O", None ),
+    ( Letter_P, None, "P", None ),
+    ( Letter_Q, None, "Q", None ),
+    ( Letter_R, None, "R", None ),
+    ( Letter_S, None, "S", None ),
+    ( Letter_T, None, "T", None ),
+    ( Letter_U, None, "U", None ),
+    ( Letter_V, None, "V", None ),
+    ( Letter_W, None, "W", None ),
+    ( Letter_X, None, "X", None ),
+    ( Letter_Y, None, "Y", None ),
+    ( Letter_Z, None, "Z", None ),
+    ( Dash, None, "Dash", None ),
+    ( Letter_dot, None, "Letter_dot", None ),
+]
 
 
 origin_kmap = [
@@ -239,7 +389,7 @@ origin_kmap = [
     ( Letter_little_D, None, "Letter_little_D", (12, 23)),
     ( LARGE0, DISPLI, "LARGE0", (10, 5) ),
     ( LARGE1, DISPLI, "LARGE1", (15, 5) ),
-    ( Letter_K, None, "Letter_K", (10, 220) ),
+    ( Letter_wide_K, None, "Letter_wide_K", (10, 220) ),
     ( Dash, None, "Dash", (22, 230) ),
     ( Letter_M, None, "Letter_M", (32, 220) ),
     ( Letter_A, None, "Letter_A", (42, 220) ),
@@ -353,10 +503,23 @@ def show_info(name, shape):
     #print()
 
 def draw_list(turtle, list_of_lines):
+    last_offset_x = 0
+    last_offset_y = 0
+
     for item in list_of_lines:
         lines, offset_table, name, offset = item
-        base_offset_x = offset[0]
-        base_offset_y = offset[1]
+        if offset != None:
+            base_offset_x = offset[0]
+            base_offset_y = offset[1]
+        else:
+            base_offset_x = last_offset_x + 14
+            base_offset_y =last_offset_y
+            if base_offset_x > 200:
+                base_offset_x = 0
+                base_offset_y += 25
+
+        last_offset_x = base_offset_x
+        last_offset_y = base_offset_y
 
         if offset_table is None:
             draw_lines(turtle, lines, offset_x = base_offset_x, offset_y = base_offset_y)
@@ -382,7 +545,8 @@ def main():
     wn.title("Turtle")
     myTurtle = turtle.Turtle()
 
-    draw_list(myTurtle, origin_kmap)
+    #draw_list(myTurtle, origin_kmap)
+    draw_list(myTurtle, alphabet)
 
     # myTurtle.forward(100)
     turtle.done()
