@@ -30,7 +30,9 @@ DISPLI = [
 MOVE = 0
 DRAW = 128
 
-GRID = [
+GRID = {
+'size' : (200, 200),
+'data' : [
     # Basic Grid
     # Outside
     MOVE, 0, 0, DRAW, 40, 40, 
@@ -43,227 +45,267 @@ GRID = [
     MOVE, 200, 160, DRAW, 40, 160, 
     MOVE, 40, 120,  DRAW, 200, 120, 
     MOVE, 200, 80, DRAW, 40, 80, 
-]
+] }
 
-GRID_coordinates = [
-    # Small 0 and 1's 
-    MOVE, 52, 23, DRAW, 58, 23, DRAW, 58, 37, DRAW, 52, 37, DRAW, 52, 23, 
-    MOVE, 62, 23, DRAW, 68, 23, DRAW, 68, 37, DRAW, 62, 37, DRAW, 62, 23, 
-    MOVE, 92, 23, DRAW, 98, 23, DRAW, 98, 37, DRAW, 92, 37, DRAW, 92, 23, 
-    MOVE, 105, 23, DRAW, 105, 37, 
-    MOVE, 135, 23, DRAW, 135, 37, 
-    MOVE, 145, 23, DRAW, 145, 37, 
-    MOVE, 175, 23, DRAW, 175, 37, 
-    MOVE, 182, 23, DRAW, 188, 23, DRAW, 188, 37, DRAW, 182, 37, DRAW, 182, 23, 
-    MOVE, 21, 53, DRAW, 27, 53, DRAW, 27, 67, DRAW, 21, 67, DRAW, 21, 53, 
-    MOVE, 31, 53, DRAW, 37, 53, DRAW, 37, 67, DRAW, 31, 67, DRAW, 31, 53, 
-    MOVE, 21, 93, DRAW, 27, 93, DRAW, 27, 107, DRAW, 21, 107, DRAW, 21, 93, 
-    MOVE, 34, 93, DRAW, 34, 107, 
-    MOVE, 24, 133, DRAW, 24, 147, 
-    MOVE, 34, 133, DRAW, 34, 147, 
-    MOVE, 24, 173, DRAW, 24, 187, 
-    MOVE, 31, 173, DRAW, 37, 173, DRAW, 37, 187, DRAW, 31, 187, DRAW, 31, 173, 
+# Small 0 and 1's 
+GRID_coordinates = {
+'size' : (167, 164),
+'data' : [
+    MOVE, 31, 0, DRAW, 37, 0, DRAW, 37, 14, DRAW, 31, 14, DRAW, 31, 0, 
+    MOVE, 41, 0, DRAW, 47, 0, DRAW, 47, 14, DRAW, 41, 14, DRAW, 41, 0, 
+    MOVE, 71, 0, DRAW, 77, 0, DRAW, 77, 14, DRAW, 71, 14, DRAW, 71, 0, 
+    MOVE, 84, 0, DRAW, 84, 14, 
+    MOVE, 114, 0, DRAW, 114, 14, MOVE, 124, 0, DRAW, 124, 14, 
+    MOVE, 154, 0, DRAW, 154, 14, 
+    MOVE, 161, 0, DRAW, 167, 0, DRAW, 167, 14, DRAW, 161, 14, DRAW, 161, 0, 
+    MOVE, 0, 30, DRAW, 6, 30, DRAW, 6, 44, DRAW, 0, 44, DRAW, 0, 30, 
+    MOVE, 10, 30, DRAW, 16, 30, DRAW, 16, 44, DRAW, 10, 44, DRAW, 10, 30, 
+    MOVE, 0, 70, DRAW, 6, 70, DRAW, 6, 84, DRAW, 0, 84, DRAW, 0, 70, 
+    MOVE, 13, 70, DRAW, 13, 84, 
+    MOVE, 3, 110, DRAW, 3, 124, 
+    MOVE, 13, 110, DRAW, 13, 124, 
+    MOVE, 3, 150, DRAW, 3, 164, 
+    MOVE, 10, 150, DRAW, 16, 150, DRAW, 16, 164, DRAW, 10, 164, DRAW, 10, 150, 
+] } 
 
-]
+Letter_little_A = {
+'size' : (6, 14),
+'data' : [
+    MOVE, 0, 14, DRAW, 0, 2, DRAW, 2, 0, DRAW, 4, 0, 
+    DRAW, 6, 2, DRAW, 6, 7, DRAW, 0, 7, MOVE, 6, 7, 
+    DRAW, 6, 14, 
+] } 
 
-Letter_little_A = [
-    # Small 'A'
-    MOVE, 22, 17, DRAW, 22, 5, DRAW, 24, 3, DRAW, 26, 3, DRAW, 28, 5, DRAW, 28, 10, DRAW, 22, 10, 
-    MOVE, 28, 10, DRAW, 28, 17, 
-]
+Letter_little_B = {
+'size' : (6, 14),
+'data' : [
+    MOVE, 0, 0, DRAW, 4, 0, DRAW, 6, 2, DRAW, 6, 5, 
+    DRAW, 4, 7, DRAW, 0, 7, MOVE, 4, 7, DRAW, 6, 9, 
+    DRAW, 6, 12, DRAW, 4, 14, DRAW, 0, 14, DRAW, 0, 0, 
+] } 
 
-Letter_little_B = [
-    # Small 'B'
-    MOVE, 32, 3, DRAW, 36, 3, DRAW, 38, 5, DRAW, 38, 8, DRAW, 36, 10, DRAW, 32, 10,     
-    MOVE, 36, 10, DRAW, 38, 12, DRAW, 38, 15, DRAW, 36, 17, 
-    DRAW, 32, 17, DRAW, 32, 3, 
-]
+Letter_little_C = {
+'size' : (6, 14),
+'data' : [
+    MOVE, 6, 2, DRAW, 4, 0, DRAW, 2, 0, DRAW, 0, 2, 
+    DRAW, 0, 12, DRAW, 2, 14, DRAW, 4, 14, DRAW, 6, 12, 
+] } 
 
-Letter_little_C = [
-    # Small 'C'
-    MOVE, 8, 25, DRAW, 6, 23, DRAW, 4, 23, 
-    DRAW, 2, 25, DRAW, 2, 35, DRAW, 4, 37, DRAW, 6, 37, 
-    DRAW, 8, 35, 
-]
+Letter_little_D = {
+'size' : (6, 14),
+'data' : [
+    MOVE, 0, 0, DRAW, 4, 0, DRAW, 6, 2, DRAW, 6, 12, 
+    DRAW, 4, 14, DRAW, 0, 14, DRAW, 0, 0, 
+] } 
 
-Letter_little_D = [
-    # Small 'D'
-    MOVE, 12, 23, DRAW, 16, 23, DRAW, 18, 25, 
-    DRAW, 18, 35, DRAW, 16, 37, DRAW, 12, 37, DRAW, 12, 23, 
-]
 
-LARGE0 = [
+LARGE0 = {
+'size' : (0, 0),
+'data' : [
     MOVE, 15, 5, DRAW, 25, 5, DRAW, 30, 10, DRAW, 30, 
     30, DRAW, 25, 35, DRAW, 15, 35, DRAW, 10, 30, DRAW, 10, 10, DRAW, 15, 5,  
-]
+] }
 
 
-LARGE1 = [
+LARGE1 = {
+'size' : (0, 0),
+'data' : [
     MOVE, 15, 10, DRAW, 20, 5, DRAW, 20, 35, MOVE, 15, 35, DRAW, 25, 35,  
-]
+] }
 
     # Stuff down the bottom of the display
-'''
-            '''
 
-Letter_K = [
-    MOVE, 10, 220, DRAW, 10, 240, MOVE, 20, 240, DRAW, 10, 230, DRAW, 20, 220, 
-]
+Letter_K = {
+'size' : (10, 20),
+'data' : [
+    MOVE, 0, 0, DRAW, 0, 20, MOVE, 10, 20, DRAW, 0, 10, 
+    DRAW, 10, 0, 
+] } 
 
-Dash = [
-    MOVE, 22, 230, DRAW, 28, 230, 
-]
+Dash = {
+'size' : (6, 0),
+'data' : [
+    MOVE, 0, 0, DRAW, 6, 0, 
+] } 
 
-Letter_M = [
-    MOVE, 32, 240, DRAW, 32, 220, DRAW, 35, 223, 
-    DRAW, 38, 220, DRAW, 38, 240, 
-]
+Letter_M = {
+'size' : (6, 20),
+'data' : [
+    MOVE, 0, 20, DRAW, 0, 0, DRAW, 3, 3, DRAW, 6, 0, 
+    DRAW, 6, 20, 
+] } 
 
-Letter_A = [
-    MOVE, 42, 240, DRAW, 42, 223, DRAW, 45, 220, 
-    DRAW, 48, 223, DRAW, 48, 230, DRAW, 42, 230, 
-    MOVE, 48, 230, DRAW, 48, 240,
-]
+Letter_A = {
+'size' : (6, 20),
+'data' : [
+    MOVE, 0, 20, DRAW, 0, 3, DRAW, 3, 0, DRAW, 6, 3, 
+    DRAW, 6, 10, DRAW, 0, 10, MOVE, 6, 10, DRAW, 6, 20, 
+] } 
 
-Letter_P = [
-    MOVE, 52, 240, DRAW, 52, 220, DRAW, 55, 220, DRAW, 58, 223, DRAW, 58, 227, DRAW, 55, 230, DRAW, 52, 230, 
-]
+Letter_P = {
+'size' : (6, 20),
+'data' : [
+    MOVE, 0, 20, DRAW, 0, 0, DRAW, 3, 0, DRAW, 6, 3, 
+    DRAW, 6, 7, DRAW, 3, 10, DRAW, 0, 10, 
+] } 
 
-Letter_P2 = [
-    MOVE, 62, 240, DRAW, 62, 220, DRAW, 65, 220, DRAW, 68, 223, DRAW, 68, 227, DRAW, 65, 230, DRAW, 62, 230, 
-]
+Letter_P2 = {
+'size' : (6, 20),
+'data' : [
+    MOVE, 0, 20, DRAW, 0, 0, DRAW, 3, 0, DRAW, 6, 3, 
+    DRAW, 6, 7, DRAW, 3, 10, DRAW, 0, 10, 
+] } 
 
-Letter_E = [
-    MOVE, 78, 240, DRAW, 72, 240, DRAW, 72, 220, 
-    DRAW, 78, 220, MOVE, 72, 230, DRAW, 76, 230, 
-]
+Letter_E = {
+'size' : (6, 20),
+'data' : [
+    MOVE, 6, 20, DRAW, 0, 20, DRAW, 0, 0, DRAW, 6, 0, 
+    MOVE, 0, 10, DRAW, 4, 10, 
+] } 
 
-Letter_R = [
-    MOVE, 82, 240, DRAW, 82, 220, DRAW, 
-    85, 220, DRAW, 88, 223, DRAW, 88, 227, DRAW, 85, 230, DRAW, 88, 233, DRAW, 88, 
-    240, 
-]
+Letter_R = {
+'size' : (6, 20),
+'data' : [
+    MOVE, 0, 20, DRAW, 0, 0, DRAW, 3, 0, DRAW, 6, 3, 
+    DRAW, 6, 7, DRAW, 3, 10, DRAW, 6, 13, DRAW, 6, 20, 
+] } 
 
-small_b = [    
-    MOVE, 100, 225, DRAW, 100, 235, DRAW, 104, 235, DRAW, 104, 230, DRAW, 100, 230, 
-]
+small_b = {
+'size' : (4, 10),
+'data' : [
+    MOVE, 0, 0, DRAW, 0, 10, DRAW, 4, 10, DRAW, 4, 5, 
+    DRAW, 0, 5, 
+] } 
 
-small_y = [
-    MOVE, 106, 230, DRAW, 106, 235, DRAW, 110, 235, DRAW, 110, 240, DRAW, 106, 240, 
-    MOVE, 110, 235, DRAW, 110, 230, 
-]
+small_y = {
+'size' : (4, 10),
+'data' : [
+    MOVE, 0, 0, DRAW, 0, 5, DRAW, 4, 5, DRAW, 4, 10, 
+    DRAW, 0, 10, MOVE, 4, 5, DRAW, 4, 0, 
+] } 
 
-Letter_R2 = [ 
-    MOVE, 122, 240, DRAW, 122, 220, DRAW, 125, 220, DRAW, 128, 223, 
-    DRAW, 128, 227, DRAW, 125, 230, DRAW, 128, 233, DRAW, 128, 240, 
-]
+Letter_R2 = {
+'size' : (6, 20),
+'data' : [
+    MOVE, 0, 20, DRAW, 0, 0, DRAW, 3, 0, DRAW, 6, 3, 
+    DRAW, 6, 7, DRAW, 3, 10, DRAW, 6, 13, DRAW, 6, 20, 
+] } 
 
-Letter_O = [ 
-    # O
-    MOVE, 135, 240, DRAW, 132, 237, DRAW, 132, 223, DRAW, 135, 220, 
-    DRAW, 138, 223, DRAW, 138, 237, DRAW, 135, 240, 
+Letter_O = {
+'size' : (6, 20),
+'data' : [
+    MOVE, 3, 20, DRAW, 0, 17, DRAW, 0, 3, DRAW, 3, 0, 
+    DRAW, 6, 3, DRAW, 6, 17, DRAW, 3, 20, 
+] } 
 
-]
+Letter_B = {
+'size' : (6, 20),
+'data' : [
+    MOVE, 0, 20, DRAW, 0, 0, DRAW, 3, 0, DRAW, 6, 3, 
+    DRAW, 6, 7, DRAW, 3, 10, DRAW, 6, 13, DRAW, 6, 17, 
+    DRAW, 3, 20, DRAW, 0, 20, 
+] } 
 
-Letter_B = [
-    # B
-    MOVE, 142, 240, 
-    DRAW, 142, 220, DRAW, 145, 220, DRAW, 148, 223, DRAW, 148, 227, 
-    DRAW, 145, 230, DRAW, 148, 233, DRAW, 148, 237, DRAW, 145, 240, 
-    DRAW, 142, 240, 
-]
+Letter_dot = {
+'size' : (2, 2),
+'data' : [
+    MOVE, 0, 2, DRAW, 2, 2, DRAW, 2, 0, DRAW, 0, 0, 
+    DRAW, 0, 2, 
+] } 
 
-Letter_dot = [ 
-    # dot
-    MOVE, 154, 240, DRAW, 156, 240, DRAW, 156, 238, 
-    DRAW, 154, 238, DRAW, 154, 240, 
+Letter_P3 = {
+'size' : (6, 20),
+'data' : [
+    MOVE, 0, 20, DRAW, 0, 0, DRAW, 3, 0, DRAW, 6, 3, 
+    DRAW, 6, 7, DRAW, 3, 10, DRAW, 0, 10, 
+] } 
 
-]
+Letter_R3 = {
+'size' : (6, 20),
+'data' : [
+    MOVE, 0, 20, DRAW, 0, 0, DRAW, 3, 0, DRAW, 6, 3, 
+    DRAW, 6, 7, DRAW, 3, 10, DRAW, 6, 13, DRAW, 6, 20, 
+] } 
 
-Letter_P3 = [ 
-    # P
-    MOVE, 162, 240, DRAW, 162, 220, 
-    DRAW, 165, 220, DRAW, 168, 223, DRAW, 168, 227, DRAW, 165, 230, 
-    DRAW, 162, 230, 
-]
+Letter_O2 = {
+'size' : (6, 20),
+'data' : [
+    MOVE, 3, 20, DRAW, 0, 17, DRAW, 0, 3, DRAW, 3, 0, 
+    DRAW, 6, 3, DRAW, 6, 17, DRAW, 3, 20, 
+] } 
 
-Letter_R3 = [ 
-    # R3
-    MOVE, 172, 240, DRAW, 172, 220, DRAW, 175, 220, 
-    DRAW, 178, 223, DRAW, 178, 227, DRAW, 175, 230, DRAW, 178, 233, 
-    DRAW, 178, 240, 
+Letter_B2 = {
+'size' : (6, 20),
+'data' : [
+    MOVE, 0, 20, DRAW, 0, 0, DRAW, 3, 0, DRAW, 6, 3, 
+    DRAW, 6, 7, DRAW, 3, 10, DRAW, 6, 13, DRAW, 6, 17, 
+    DRAW, 3, 20, DRAW, 0, 20, 
+] } 
 
-]
+Letter_I = {
+'size' : (4, 20),
+'data' : [
+    MOVE, 0, 20, DRAW, 4, 20, MOVE, 2, 20, DRAW, 2, 0, 
+    MOVE, 0, 0, DRAW, 4, 0, 
+] } 
 
-Letter_O2 = [ 
-    # O2
-    MOVE, 185, 240, DRAW, 182, 237, DRAW, 182, 223, 
-    DRAW, 185, 220, DRAW, 188, 223, DRAW, 188, 237, DRAW, 185, 240, 
+Letter_N = {
+'size' : (6, 20),
+'data' : [
+    MOVE, 0, 20, DRAW, 0, 0, DRAW, 3, 0, DRAW, 6, 3, 
+    DRAW, 6, 20, 
+] } 
 
-]
+Letter_cross_dot = {
+'size' : (5, 5),
+'data' : [
+    MOVE, 0, 5, DRAW, 5, 5, DRAW, 0, 0, DRAW, 5, 0, 
+    DRAW, 0, 5, 
+] } 
 
-Letter_B2 = [ 
-    # B
-    MOVE, 192, 240, DRAW, 192, 220, DRAW, 195, 220, DRAW, 198, 223, 
-    DRAW, 198, 227, DRAW, 195, 230, DRAW, 198, 233, DRAW, 198, 237, 
-    DRAW, 195, 240, DRAW, 192, 240, 
 
-]
 
-Letter_I = [ 
-    # I
-    MOVE, 203, 240, DRAW, 207, 240, 
-    MOVE, 205, 240, DRAW, 205, 220, MOVE, 203, 220, DRAW, 207, 220, 
-
-]
-
-Letter_N = [ 
-    # N
-    MOVE, 212, 240, DRAW, 212, 220, DRAW, 215, 220, DRAW, 218, 223, 
-    DRAW, 218, 240, 
-
-]
-
-Letter_cross_dot = [ 
-    # Cross dot
-    MOVE, 225, 240, DRAW, 230, 240, DRAW, 225, 235, 
-    DRAW, 230, 235, DRAW, 225, 240,  
-]
 
 all_lines = [
-    ( GRID, None, "GRID"),
-    ( GRID_coordinates, None, "GRID_coordinates"),
-    ( Letter_little_A, None, "Letter_little_A"),
-    ( Letter_little_B, None, "Letter_little_B"),
-    ( Letter_little_C, None, "Letter_little_C"),
-    ( Letter_little_D, None, "Letter_little_D"),
-    ( LARGE0, DISPLI, "LARGE0" ),
-    ( LARGE1, DISPLI, "LARGE1" ),
-    ( Letter_K, None, "Letter_K" ),
-    ( Dash, None, "Dash" ),
-    ( Letter_M, None, "Letter_M" ),
-    ( Letter_A, None, "Letter_A" ),
-    ( Letter_P, None, "Letter_P" ),
-    ( Letter_P2, None, "Letter_P2" ),
-    ( Letter_E, None, "Letter_E" ),
-    ( Letter_R, None, "Letter_R" ),
-    ( small_b, None, "small_b" ),
-    ( small_y, None, "small_y" ),
-    ( Letter_R2, None, "Letter_R2" ),
-    ( Letter_O, None, "Letter_O" ),
-    ( Letter_B, None, "Letter_B" ),
-    ( Letter_dot, None, "Letter_dot" ),
-    ( Letter_P3, None, "Letter_P3" ),
-    ( Letter_R3, None, "Letter_R3" ),
-    ( Letter_O2, None, "Letter_O2" ),
-    ( Letter_B2, None, "Letter_B2" ),
-    ( Letter_I, None, "Letter_I" ),
-    ( Letter_N, None, "Letter_N" ),
-    ( Letter_cross_dot, None, "Letter_cross_dot" ),
+    ( GRID, None, "GRID", (0, 0)),
+    ( GRID_coordinates, None, "GRID_coordinates", (21, 23)),
+    ( Letter_little_A, None, "Letter_little_A", (22, 3)),
+    ( Letter_little_B, None, "Letter_little_B", (32, 3)),
+    ( Letter_little_C, None, "Letter_little_C", (2, 23)),
+    ( Letter_little_D, None, "Letter_little_D", (12, 23)),
+    ( LARGE0, DISPLI, "LARGE0", (0, 0) ),
+    ( LARGE1, DISPLI, "LARGE1", (0, 0) ),
+    ( Letter_K, None, "Letter_K", (10, 220) ),
+    ( Dash, None, "Dash", (22, 230) ),
+    ( Letter_M, None, "Letter_M", (32, 220) ),
+    ( Letter_A, None, "Letter_A", (42, 220) ),
+    ( Letter_P, None, "Letter_P", (52, 220) ),
+    ( Letter_P2, None, "Letter_P2", (62, 220) ),
+    ( Letter_E, None, "Letter_E", (72, 220) ),
+    ( Letter_R, None, "Letter_R", (82, 220) ),
+    ( small_b, None, "small_b", (100, 225) ),
+    ( small_y, None, "small_y", (106, 230) ),
+    ( Letter_R2, None, "Letter_R2", (122, 220) ),
+    ( Letter_O, None, "Letter_O", (132, 220) ),
+    ( Letter_B, None, "Letter_B", (142, 220) ),
+    ( Letter_dot, None, "Letter_dot", (154, 238) ),
+    ( Letter_P3, None, "Letter_P3", (162, 220) ),
+    ( Letter_R3, None, "Letter_R3", (172, 220) ),
+    ( Letter_O2, None, "Letter_O2", (182, 220) ),
+    ( Letter_B2, None, "Letter_B2", (192, 220) ),
+    ( Letter_I, None, "Letter_I", (203, 220) ),
+    ( Letter_N, None, "Letter_N", (212, 220) ),
+    ( Letter_cross_dot, None, "Letter_cross_dot", (225, 235) ),
 ]
 
 
-def draw_lines(turtle, lines, offset_x = 0, offset_y = 0):
+def draw_lines(turtle, shape, offset_x = 0, offset_y = 0):
+
+    size = shape['size']
+    size_x = size[0]
+    size_y = size[1] 
+    lines = shape['data']
+
     index = 0
     while index < len(lines):
         state = lines[index]
@@ -279,16 +321,20 @@ def draw_lines(turtle, lines, offset_x = 0, offset_y = 0):
         else:
             print("Don't know state?!?! State=", state)
 
-def show_info(name, lines):
+def show_info(name, shape):
     # offset x (minimum)
     # offset y (minimum)
     # height
     # width
-    # list of points without offsets, and 128=DRAW, 0=NO_DRAW replaced
-    # width, height metadata
-    output = []
+
+    size = shape['size']
+    size_x = size[0]
+    size_y = size[1] 
+
+    lines = shape['data']
+
+    # Find min and max
     index = 0
-    number = 0
     min_x = 1000000
     min_y = 1000000
     max_x = 0
@@ -303,6 +349,23 @@ def show_info(name, lines):
         max_y = max(y, max_y)
 
         index += 3
+
+    if size_x != (max_x - min_x) or size_y != (max_y - min_y):
+        print("Size doesn't match?")
+        print(f"    {size_x} != ({max_x} - {min_x}) or {size_y} != ({max_y} - {min_y})")
+              
+    # list of points without offsets, and 128=DRAW, 0=NO_DRAW replaced
+    # width, height metadata
+
+    output = []
+    index = 0
+    number = 0
+    while index < len(lines):
+        state = lines[index]
+        x = lines[index+1]
+        y = lines[index+2]
+
+        index += 3
         if state == 128:
             state = "DRAW"
         elif state == 0:
@@ -315,27 +378,29 @@ def show_info(name, lines):
             output.append("\n    ")
             number = 4
         number -= 1
-        output.append(f"{state}, {x}, {y}, ")
+        output.append(f"{state}, {x-min_x}, {y-min_y}, ")
 
-
-
-    print(f"{name} = ", end="")
-    print(f"    {{ offset:({min_x}, {min_y}), data:[ # max=({max_x}, {max_y}), size=({max_x-min_x}, {max_y-min_y})")
-    print("[", end="")
+    print(f"{name} = {{")
+    print(f"size : ({max_x-min_x}, {max_y-min_y}),")
+    print("data : [", end="")
     print("".join(output))
-    print("] }} \n")
+    print("] } \n")
+    print(f"# offset   , ({min_x}, {min_y})")
+    print()
 
 def draw_list(turtle, list_of_lines):
     for item in list_of_lines:
-        lines, offset_table, name = item
+        lines, offset_table, name, offset = item
+        base_offset_x = offset[0]
+        base_offset_y = offset[1]
 
         if offset_table is None:
-            draw_lines(turtle, lines)
+            draw_lines(turtle, lines, offset_x = base_offset_x, offset_y = base_offset_y)
             show_info(name, lines)
         else:
             number_entries = len(offset_table)//2
             for i in range(number_entries):
-                draw_lines(turtle, lines, offset_x=offset_table[i*2], offset_y=offset_table[2*i+1])
+                draw_lines(turtle, lines, offset_x = base_offset_x + offset_table[i*2], offset_y = base_offset_y + offset_table[2*i+1])
 
 
 
