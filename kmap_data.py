@@ -382,13 +382,13 @@ def show_info(name, shape):
         number -= 1
         output.append(f"{state}, {x-min_x}, {y-min_y}, ")
 
-    print(f"{name} = {{")
-    print(f"size : ({max_x-min_x}, {max_y-min_y}),")
-    print("data : [", end="")
-    print("".join(output))
-    print("] } \n")
-    print(f"# offset   , ({min_x}, {min_y})")
-    print()
+    #print(f"{name} = {{")
+    #print(f"'size' : ({max_x-min_x}, {max_y-min_y}),")
+    #print("'data' : [", end="")
+    #print("".join(output))
+    #print("] } \n")
+    #print(f"# offset   , ({min_x}, {min_y})")
+    #print()
 
 def draw_list(turtle, list_of_lines):
     for item in list_of_lines:
@@ -398,7 +398,7 @@ def draw_list(turtle, list_of_lines):
 
         if offset_table is None:
             draw_lines(turtle, lines, offset_x = base_offset_x, offset_y = base_offset_y)
-            #show_info(name, lines)
+            show_info(name, lines)
         else:
             number_entries = len(offset_table)//2
             for i in range(number_entries):
