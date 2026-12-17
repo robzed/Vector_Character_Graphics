@@ -1,5 +1,7 @@
 # Vector Character Graphics
 
+![Screenshot of A to Z and 0 to 9 as well as sentence example](vector_graphics.jpg)
+
 ## Overview
 
 These are mostly a set of integer numbers that produce a set of letters and numbers.

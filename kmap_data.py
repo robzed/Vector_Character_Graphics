@@ -1,4 +1,4 @@
-# Vector Graphics
+# Vector Graphics Characters
 # Copyright (c) 1990-2026 Rob Probin
 # Based on original from Rob Probin's Coventry University Project "A Kaunaugh Map Display" 1990-1991.
 #
